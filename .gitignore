@@ -1,0 +1,12 @@
+# Build output
+*.app
+
+# macOS
+.DS_Store
+
+# Old binary (predecessor)
+ScrollTiltSwitcher
+
+# Test scripts (not part of the app)
+test_drag.swift
+test_scroll.swift
